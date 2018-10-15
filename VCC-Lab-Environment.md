@@ -29,14 +29,19 @@ If everything is added correctly in db as show above then you will be able to se
 ![vmt portal settings](https://github.com/virtualq/QConnect/blob/master/Docs/Images/db_configs_vmt.jpg)
 
 
-**Update IVR Script:**  
+**Update IVR Script:**
+
 1.	LineUpCaller:  
+
    a.	Using called number ask VQconnector “getlineidbyphonenumber” to get line id.  
    b.	Ask VQconnector if the caller is linedup already or not by using “verifycaller”  
    c.	If caller is not lined up, line it up with virtualQ using “lineupcaller” and disconnect the call after a thankyou   prompt.
 
+
 2.	Lined up caller calls back:  
-If Caller is already linedup and it’s a caller calling back then do following steps:  
+
+If Caller is already linedup and it’s a caller calling back then do following steps:    
+
    a.	Tell VQconnector via “Notifycallerconnected” about the callback  
    b.	Play greeting to caller until agent is not connected.  
    c.	VQconnector now will assign a free agent with this call  
@@ -46,14 +51,18 @@ If Caller is already linedup and it’s a caller calling back then do following 
    f.	Else keep repating from step c.  
    g.	Scripts ends when caller drops or agent is connected and call is marked finished using “NotifyCallerFinished”  
 
+
 3.	Linedup caller Dialout:  
+
 If call is linedup using Callbackext option then vcc will dial out call on behalf of virtualQ when its signaled by VQconnector:  
+
    a.	Connect to “Voxtron.virtualQ” db and look for table Callbacks. Db connector will pick up the caller number with status “Dialing”  
    b.	And then dial call the call to customer.   
    c.	If customer is connected script is navigated to “Lined up caller calls back” flow.  
 
 
 **IVR portal for dial outs:**  
+
 For caller dialout following settings are configured in ivr portal:  
                                                       
 ![](https://github.com/virtualq/QConnect/blob/master/Docs/Images/ivr_settings_1.jpg)
@@ -74,10 +83,12 @@ SELECT CallbackId{CallId},[SourcePhoneNumber] + '|' +[TargetPhoneNumber]{PhoneNu
 
 
 **VQConnector Installation:**  
+
 After able all configuration what left is to install Voxtron VQconnector service.  Service is installed on following path:
 "C:\Program Files (x86)\Voxtron\Voxtron.virtualQ.Connector.Service"  
 Please all the binaries here in the above folder and run the install file as “Administrator”. This will install VQconnector in windows services.
 
 Change configurations in “Voxtron.VirtualQ.Connector.Service.exe.config” according to the above vcc settings.  
+
    a.	set config for DataContext and VMTContext like data source, userID and password  
    b.	set logger info if needed.  
