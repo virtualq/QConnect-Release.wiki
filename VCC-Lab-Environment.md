@@ -1,9 +1,9 @@
 
-To run VQconnector with vcc, following environment settings must be configured on default vcc lab setup:
-     * Db settings
-     * Update IVR Script
-     * IVR portal for dial outs
-     * VQConnector Installation
+To run VQconnector with vcc, following environment settings must be configured on default vcc lab setup:  
+     * Db settings  
+     * Update IVR Script  
+     * IVR portal for dial outs  
+     * VQConnector Installation  
 
 **DB settings:**
 
