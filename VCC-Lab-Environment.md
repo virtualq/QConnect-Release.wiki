@@ -31,13 +31,13 @@ If everything is added correctly in db as show above then you will be able to se
 
 **Update IVR Script:**
 
-**1.** **LineUpCaller:**  
+1. **LineUpCaller:**  
    **a.**    Using called number ask VQconnector “getlineidbyphonenumber” to get line id.  
    **b.**    Ask VQconnector if the caller is linedup already or not by using “verifycaller”  
    **c.**    If caller is not lined up, line it up with virtualQ using “lineupcaller” and disconnect the call after a thankyou   prompt.
 
 
-**2.** **Lined up caller calls back:** If Caller is already linedup and it’s a caller calling back then do following steps:  
+2. **Lined up caller calls back:** If Caller is already linedup and it’s a caller calling back then do following steps:  
    **a.**    Tell VQconnector via “Notifycallerconnected” about the callback  
    **b.**    Play greeting to caller until agent is not connected.  
    **c.**    VQconnector now will assign a free agent with this call  
@@ -48,7 +48,7 @@ If everything is added correctly in db as show above then you will be able to se
    **g.**    Scripts ends when caller drops or agent is connected and call is marked finished using “NotifyCallerFinished”  
 
 
-**3.** **Linedup caller Dialout:** If call is linedup using Callbackext option then vcc will dial out call on behalf of virtualQ when its signaled by VQconnector:  
+3. **Linedup caller Dialout:** If call is linedup using Callbackext option then vcc will dial out call on behalf of virtualQ when its signaled by VQconnector:  
 
    **a.**    Connect to “Voxtron.virtualQ” db and look for table Callbacks. Db connector will pick up the caller number with status “Dialing”  
    **b.**    And then dial call the call to customer.   
