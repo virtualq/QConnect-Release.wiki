@@ -1,8 +1,8 @@
 
 To run VQconnector with vcc, following environment settings must be configured on default vcc lab setup:  
      1. Db settings  
-     2. Update IVR Script  
-     3. IVR portal for dial outs  
+     2. IVR portal for dial outs  
+     3. Update IVR Script  
      4. VQConnector Installation  
 
 **DB settings:**  
@@ -27,6 +27,27 @@ We have a separate database, in VCC DB store for virtualQ, called Voxtron.virtua
 If everything is added correctly in db as show above then you will be able to see virtualQ configuration in vmt as following:  
  
 ![vmt portal settings](https://github.com/virtualq/QConnect/blob/master/Docs/Images/db_configs_vmt.jpg)
+
+
+**IVR portal for dial outs:**  
+
+For caller dialout following settings are configured in ivr portal:  
+                                                      
+![](https://github.com/virtualq/QConnect/blob/master/Docs/Images/ivr_settings_1.jpg)
+
+![](https://github.com/virtualq/QConnect/blob/master/Docs/Images/ivr_settings_2.jpg)
+
+![](https://github.com/virtualq/QConnect/blob/master/Docs/Images/ivr_settings_3.jpg)
+
+![](https://github.com/virtualq/QConnect/blob/master/Docs/Images/ivr_settings_4.jpg) 
+
+ 
+
+SetCallResult Query:  
+UPDATE Callbacks SET Status='{CallResult}' WHERE CallbackId='{CallId}';
+
+GetNextCall Query:  
+SELECT CallbackId{CallId},[SourcePhoneNumber] + '|' +[TargetPhoneNumber]{PhoneNumber},[LineId]{CustomVariable} FROM Callbacks WHERE Status='PENDING';UPDATE Callbacks SET Status='DIALING' WHERE CallbackId='{CallId}';
 
 
 **Update IVR Script:**
@@ -54,27 +75,6 @@ If everything is added correctly in db as show above then you will be able to se
    **a.**    Connect to “Voxtron.virtualQ” db and look for table Callbacks. Db connector will pick up the caller number with status “Dialing”  
    **b.**    And then dial call the call to customer.   
    **c.**    If customer is connected script is navigated to “Lined up caller calls back” flow.  
-
-
-**IVR portal for dial outs:**  
-
-For caller dialout following settings are configured in ivr portal:  
-                                                      
-![](https://github.com/virtualq/QConnect/blob/master/Docs/Images/ivr_settings_1.jpg)
-
-![](https://github.com/virtualq/QConnect/blob/master/Docs/Images/ivr_settings_2.jpg)
-
-![](https://github.com/virtualq/QConnect/blob/master/Docs/Images/ivr_settings_3.jpg)
-
-![](https://github.com/virtualq/QConnect/blob/master/Docs/Images/ivr_settings_4.jpg) 
-
- 
-
-SetCallResult Query:  
-UPDATE Callbacks SET Status='{CallResult}' WHERE CallbackId='{CallId}';
-
-GetNextCall Query:  
-SELECT CallbackId{CallId},[SourcePhoneNumber] + '|' +[TargetPhoneNumber]{PhoneNumber},[LineId]{CustomVariable} FROM Callbacks WHERE Status='PENDING';UPDATE Callbacks SET Status='DIALING' WHERE CallbackId='{CallId}';
 
 
 **VQConnector Installation:**  
