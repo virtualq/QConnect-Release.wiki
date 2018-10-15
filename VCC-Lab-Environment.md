@@ -38,6 +38,7 @@ If everything is added correctly in db as show above then you will be able to se
 
 
 2. **Lined up caller calls back:** If Caller is already linedup and it’s a caller calling back then do following steps:  
+
    **a.**    Tell VQconnector via “Notifycallerconnected” about the callback  
    **b.**    Play greeting to caller until agent is not connected.  
    **c.**    VQconnector now will assign a free agent with this call  
