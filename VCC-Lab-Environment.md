@@ -32,9 +32,9 @@ If everything is added correctly in db as show above then you will be able to se
 **Update IVR Script:**
 
 1. LineUpCaller:  
-   a.  Using called number ask VQconnector “getlineidbyphonenumber” to get line id.  
-   b.  Ask VQconnector if the caller is linedup already or not by using “verifycaller”  
-   c.  If caller is not lined up, line it up with virtualQ using “lineupcaller” and disconnect the call after a thankyou   prompt.
+   **a.**  Using called number ask VQconnector “getlineidbyphonenumber” to get line id.  
+   **b.**  Ask VQconnector if the caller is linedup already or not by using “verifycaller”  
+   **c.**  If caller is not lined up, line it up with virtualQ using “lineupcaller” and disconnect the call after a thankyou   prompt.
 
 
 2. Lined up caller calls back: If Caller is already linedup and it’s a caller calling back then do following steps:  
