@@ -6,8 +6,12 @@ To run VQconnector with vcc, following environment settings must be configured o
      * VQConnector Installation
 
 **DB settings:**
+
 We have a separate database, in VCC DB store for virtualQ, called Voxtron.virtualQ. It contains mainly 2 table:
-   ![DBTableSettings](https://github.com/virtualq/QConnect/blob/master/Docs/Images/db_settings.jpg)                                                        
+
+   ![DBTableSettings](https://github.com/virtualq/QConnect/blob/master/Docs/Images/db_settings.jpg)
+
+
 - Configuration:
       * Contains all the basic settings required for VQConnector service to run.
  //need to ask chris/wolfgang: do we add these configurations or these are filled by default //when VQ service runs
