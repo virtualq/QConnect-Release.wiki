@@ -37,7 +37,9 @@ If everything is added correctly in db as show above then you will be able to se
    **c.**    If caller is not lined up, line it up with virtualQ using “lineupcaller” and disconnect the call after a thankyou   prompt.
 
 
-2. **Lined up caller calls back:** If Caller is already linedup and it’s a caller calling back then do following steps:  
+2. **Lined up caller calls back:** 
+
+If Caller is already linedup and it’s a caller calling back then do following steps:  
 
    **a.**    Tell VQconnector via “Notifycallerconnected” about the callback  
    **b.**    Play greeting to caller until agent is not connected.  
