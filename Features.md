@@ -18,5 +18,5 @@ Following are the VCC IVR scripts steps:
 
 **Idle Agents Count:**  
 
-This Feature sends idle agents count from VCC to VirtualQ. Only free agents are counted as idle agents. It can be seen on virtualQ dashboard in Idle Column of reporting as following:  
+This feature enable Qconnect to send idle agents count from VCC to VirtualQ. Only free agents are counted as idle agents. It can be seen on virtualQ dashboard in Idle Column of reporting as following:  
 ![idle agent count column](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/idleAgentsCount_dashborad.jpg)  
