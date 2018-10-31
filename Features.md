@@ -12,9 +12,9 @@ Following are the VCC IVR scripts steps:
 2. VQcommand data format:  
 ![VQcommand Data Format](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/dataformat.jpg)  
 
-3. It can be seen on virtualQ dashboard in Idle Column of reporting as following: [call offered dashborad](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/Call_offered_dashborad.jpg)  
+3. It can be seen on virtualQ dashboard in Idle Column of reporting as following: ![call offered dashborad](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/Call_offered_dashborad.jpg)  
 
 
 **Idle Agents Count:**  
 
-This Feature sends idle agents count from VCC to VirtualQ. Only free agents are counted as idle agents. It can be seen on virtualQ dashboard in Idle Column of reporting as following: [idle agent count column](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/idleAgentsCount_dashborad.jpg)  
+This Feature sends idle agents count from VCC to VirtualQ. Only free agents are counted as idle agents. It can be seen on virtualQ dashboard in Idle Column of reporting as following: ![idle agent count column](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/idleAgentsCount_dashborad.jpg)  
