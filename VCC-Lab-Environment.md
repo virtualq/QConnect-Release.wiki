@@ -8,38 +8,38 @@ To run VQconnector with vcc, following environment settings must be configured o
 **DB settings:**  
 We have a separate database, in VCC DB store for virtualQ, called Voxtron.virtualQ. It contains mainly 2 table:  
 
-   ![DBTableSettings](https://github.com/virtualq/QConnect/blob/master/Docs/Images/db_settings.jpg)
+   ![DBTableSettings](https://github.com/virtualq/QConnect-Release/blob/master/Docs/Images/db_settings.jpg)
 
 
 - Configuration:  
       * Contains all the basic settings required for VQConnector service to run.  
  //need to ask chris/wolfgang: do we add these configurations or these are filled by default //when VQ service runs
 
-![db config](https://github.com/virtualq/QConnect/blob/master/Docs/Images/db_configs.jpg)
+![db config](https://github.com/virtualq/QConnect-Release/blob/master/Docs/Images/db_configs.jpg)
 
 - Callbacks:  
       * Contains all the callbacks info that is used to make callbacks to the client from VCC on behalf of virtualQ.  
 
 //add complete description of how this table works with code and ivr scripts  
 
-![db callback settings](https://github.com/virtualq/QConnect/blob/master/Docs/Images/db_configs_1.jpg)
+![db callback settings](https://github.com/virtualq/QConnect-Release/blob/master/Docs/Images/db_configs_1.jpg)
 
 If everything is added correctly in db as show above then you will be able to see virtualQ configuration in vmt as following:  
  
-![vmt portal settings](https://github.com/virtualq/QConnect/blob/master/Docs/Images/db_configs_vmt.jpg)
+![vmt portal settings](https://github.com/virtualq/QConnect-Release/blob/master/Docs/Images/db_configs_vmt.jpg)
 
 
 **IVR portal for dial outs:**  
 
 For caller dialout following settings are configured in ivr portal:  
                                                       
-![](https://github.com/virtualq/QConnect/blob/master/Docs/Images/ivr_settings_1.jpg)
+![](https://github.com/virtualq/QConnect-Release/blob/master/Docs/Images/ivr_settings_1.jpg)
 
-![](https://github.com/virtualq/QConnect/blob/master/Docs/Images/ivr_settings_2.jpg)
+![](https://github.com/virtualq/QConnect-Release/blob/master/Docs/Images/ivr_settings_2.jpg)
 
-![](https://github.com/virtualq/QConnect/blob/master/Docs/Images/ivr_settings_3.jpg)
+![](https://github.com/virtualq/QConnect-Release/blob/master/Docs/Images/ivr_settings_3.jpg)
 
-![](https://github.com/virtualq/QConnect/blob/master/Docs/Images/ivr_settings_4.jpg) 
+![](https://github.com/virtualq/QConnect-Release/blob/master/Docs/Images/ivr_settings_4.jpg) 
 
  
 
