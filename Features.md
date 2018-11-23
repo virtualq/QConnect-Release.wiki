@@ -20,3 +20,23 @@ Following are the VCC IVR scripts steps:
 
 This feature enable Qconnect to send idle agents count from VCC to VirtualQ. Only free agents are counted as idle agents. It can be seen on virtualQ dashboard in Idle Column of reporting as following:  
 ![idle agent count column](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/idleAgentsCount_dashborad.jpg)  
+  
+  
+### - AHT:
+  
+1. AHT is shown in seconds on dashborad
+2. When AHT is zero "-" is shown instead of "0"
+3. AHT call calculation will be done after 10 sec intervals.
+4. Once AHT calculated for a queue, it will remain the same until its updated again.  
+  
+![AHT](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/AHTcol.png)  
+  
+  
+### - EWT:
+
+- Service Ewt is show on dashborad as following:  
+![EWT](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/ewtCol.png)  
+- Service Ewt has a min value in case of no calls or when ewt is negative. This min value can be set in db from configuration table before QConnect service start. See following image for db reference:  
+![minewt](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/MinEWT.png) 
+
+
