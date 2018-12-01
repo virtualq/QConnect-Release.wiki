@@ -50,4 +50,6 @@ This feature allows QConnect to sends virtualQ hashes of phone numbers instead o
 - Phone numbers and their hashes are stored in database table "PhoneNumberHashes" as show below:
   
 ![hashphonedbstore](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/phonenumberhashingdbstore.png)  
+- On virtualQ dashboard hashes will be show as following:  
   
+![phonehashvqashborad](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/phonenumberhashingVQdasborad.png)
