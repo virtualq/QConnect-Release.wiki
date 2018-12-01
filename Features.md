@@ -39,4 +39,15 @@ This feature enable Qconnect to send idle agents count from VCC to VirtualQ. Onl
 - Service Ewt has a min value in case of no calls or when ewt is negative. This min value can be set in db from configuration table before QConnect service start. See following image for db reference:  
 ![minewt](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/MinEWT.png) 
 
-
+### - Hash Phone Number:  
+  
+This feature allows QConnect to sends virtualQ hashes of phone numbers instead of actual phone numbers. This is done due for the data protection of call center customers. It will work under following conditions:
+- It will only work for normal calls with source = "Phone" or "Mobile"
+- Its using MD5 encryption algorithm.  
+- Its configurable, means it can be enable or disabled as per need. Configuration "EnablePhoneNumberHashing" can be changed from database as show in following:  
+  
+![phonehashconfig](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/phonenumberhashingconfig.png) 
+- Phone numbers and their hashes are stored in database table "PhoneNumberHashes" as show below:
+  
+![hashphonedbstore](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/phonenumberhashingdbstore.png)  
+  
