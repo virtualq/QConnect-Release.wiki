@@ -53,3 +53,17 @@ This feature allows QConnect to sends virtualQ hashes of phone numbers instead o
 - On virtualQ dashboard hashes will be show as following:  
   
 ![phonehashvqashborad](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/phonenumberhashingVQdasborad.png)
+
+  
+  
+### - Call Defered:  
+
+This feature informs virtualQ via QConnect if VCC is unable to contact a customer. Call this feature when caller is unavaiable for callback in IVR script. This command takes same data as other notification commands like "notifycallerconnected"
+
+Following are the VCC IVR scripts steps:  
+
+1. VQcommand "notifycallerdeferred" format:  
+![VQCommand](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/notifydefferedcommand.png)  
+
+2. VQcommand data format:  
+![VQcommand Data Format](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/notifydeffereddata.png)  
