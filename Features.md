@@ -77,11 +77,11 @@ Following are the VCC IVR scripts steps:
 Follwing new columns are added in CallBack table:  
   
   
-** Type:** This column will tell the way of contacting customer.     
+**Type:** This column will tell the way of contacting customer.     
 Type = "CallBackExt" is for making callback to the customers.  
 Type = "CallInExt" is for sending sms notification to the customer.  
   
-** ContactId:** This column will show the contact id of customer.   
+**ContactId:** This column will show the contact id of customer.   
   
   
 ![callback table](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/callbackColumsUpdate.png)  
