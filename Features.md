@@ -76,7 +76,7 @@ Following are the VCC IVR scripts steps:
 This feature will send notify customer via sms via voxtron.   
   
 Following are the steps to use this feature:  
-1. In the data setting step of LineUpCaller command, set channel=CallInExt in IVR script.  
+1. In the data setting step of LineUpCaller command, set channel=CallInExt in IVR script. When call is coming in from mobile, IVR script should line up that caller, using channel 'CallInExt'
   
 ![callinscript](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/callinFeaturescript.PNG)   
   
