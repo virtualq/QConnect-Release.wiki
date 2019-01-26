@@ -58,7 +58,7 @@ This feature allows QConnect to sends virtualQ hashes of phone numbers instead o
   
 ### - Call Defered:  
 
-This feature informs virtualQ via QConnect when VCC is unable to contact a customer. Call this feature when caller is unavailable to connect during callback in IVR script. This command takes same data as other notification commands like "notifycallerconnected"
+This feature informs virtualQ via QConnect when VCC is unable to contact a customer. Call this feature when caller is unavailable to connect during callback in IVR script. This command takes same data as other notification commands like "notifycallerconnected". The value to be set is **`notifycallerdeferred`**
 
 Following are the VCC IVR scripts steps:  
 
