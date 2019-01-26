@@ -70,6 +70,25 @@ Following are the VCC IVR scripts steps:
    
 
   
+### - CallInExt Feature:  
+  
+  
+This feature will send notify customer via sms via voxtron.   
+  
+Following are the steps to use this feature:  
+1. In the data setting step of LineUpCaller command, set channel=CallInExt in IVR script.  
+  
+![callinscript](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/callinFeaturescript.PNG)   
+  
+2. Caller will lineup on virtualQ side  as following:    
+  
+![ccallinlineup](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/callinFeature.png)  
+  
+3. When virtualQ will decide to contact the customer, it will write an entry in callback database table via QConnect with Type = "CallInExt" which will indicate that we want to notify customer via sms and voxtron will send sms to this customer.  
+  
+![callbackDbtable](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/callbackTpeColmn.png)     
+  
+  
   
 ### - CallBack Table Update:  
     
@@ -86,3 +105,6 @@ Type = "CallInExt" is for sending sms notification to the customer.
   
 ![callback table](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/callbackColumsUpdate.png)  
   
+
+
+
