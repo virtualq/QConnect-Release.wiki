@@ -106,5 +106,20 @@ Type = "CallInExt" is for sending sms notification to the customer.
 ![callback table](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/callbackColumsUpdate.png)  
   
 
-
-
+     
+  
+  
+  
+### - Stop ServiceAgentList transmission to VirtualQ:  
+     
+  
+This feature is designed to stop sending the ServieAgentList parameter to virtualQ on UpdateLineGroup and UpdateLineGroupCollection functions.
+By default this configuration will be off, which means QConnect will transmit the ServieAgentList to virtualQ
+If the configuration is on then QConnect wont send agentList to VQ.  
+  
+This configuration can be enabled/disabled from virtualQ database as shown below:  
+  
+![stopAT](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/stopaentlistTtoVQ.png)  
+  
+  
+  
