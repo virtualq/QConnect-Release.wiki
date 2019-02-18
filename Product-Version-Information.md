@@ -1,7 +1,7 @@
 Product version can be verified as follows:
   
 ### - From VirtualQ Dashborad:  
-In the CallCenter tab from left and then goto Admin tab. Theree connector version can be seen as following:  
+In the CallCenter tab from left and then goto Admin tab. There connector version can be seen as following:  
 ![cont](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/version_number_dashborad.png)  
 ###  - From Voxtron.VirtualQ.Connector.Service.dll:  
 In the properties of Voxtron.VirtualQ.Connector.Service.dll, under details tab "Product version" show version info.
