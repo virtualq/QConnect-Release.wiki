@@ -32,6 +32,10 @@ This feature enable Qconnect to send idle agents count from VCC to VirtualQ. Onl
 ![AHT](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/AHTcol.png)  
   
   
+There is a configuration "RemoveCallersInterval" in database that is used as sampling interval of calls for AHT calculation. By default its set to 60 min. So we will have 1 hour of calls to calculate AHT.  
+  
+  ![reIN](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/RemoveCallerInterval.png)
+
 ### - EWT:
 
 - Service Ewt is show on dashborad as following:  
