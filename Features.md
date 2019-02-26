@@ -25,14 +25,11 @@ This feature enable Qconnect to send idle agents count from VCC to VirtualQ. Onl
 ### - AHT:
   
 1. AHT is shown in seconds on dashborad
-2. When AHT is zero "-" is shown instead of "0"
-3. AHT call calculation will be done after 10 sec intervals.
-4. Once AHT calculated for a queue, it will remain the same until its updated again.  
+2. AHT call calculation will be done after 10 sec intervals.
+3. Once AHT calculated for a queue, it will remain the same until its updated again.  
   
 ![AHT](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/AHTcol.png)  
-  
-  
-There is a configuration "RemoveCallersInterval" in database that is used as sampling interval of calls for AHT calculation. By default its set to 60 min. So we will have 1 hour of calls to calculate AHT.  
+4. There is a configuration "RemoveCallersInterval" in database that is used as sampling interval of calls for AHT calculation. By default its set to 60 min. So we will have 1 hour of calls to calculate AHT.  
   
   ![reIN](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/RemoveCallerInterval.png)
 
