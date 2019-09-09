@@ -10,4 +10,3 @@
 |         notifycallercanceled        |        Canceled       | UpdateCallerInformation | To notify that lined up caller is being canceled i.e voxtron won't make callback for this caller |
 |         agenttransferfailed         |           ?           | UpdateCallerInformation | To notify that transfer to agent is failed                                                       |
 | notifycallerdeferred/transferfailed |        Deferred       | UpdateCallerInformation | To notify that caller is not reachable                                                           |
-|                                     |                       |                         |                                                                                                  |
