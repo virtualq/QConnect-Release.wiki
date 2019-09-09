@@ -1,5 +1,4 @@
 |          Voxtron Ivr Event          | VirtualQ Caller State |      VirtualQ Event     |                                            Description                                           |
-|:-----------------------------------:|:---------------------:|:-----------------------:|:------------------------------------------------------------------------------------------------:|
 |             calloffered             |                       |      NewCallOffered     |                   To notify virtualQ when a new call enters the voxtron system                   |
 |             lineupcaller            |        Waiting        |       LineUpCaller      |                                  To Lineup caller with virtualQ                                  |
 |       notifycallertransferred       |      Transferred?     | NotifyCallerTransferred |                      To notify that caller is being transferred to an agent                      |
