@@ -30,6 +30,9 @@ This feature enable Qconnect to send idle agents count from VCC to VirtualQ. Onl
 ![AHT](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/AHTcol.png)
 4. There is a configuration "RemoveCallersInterval" in database that is used as sampling interval of calls for AHT calculation. By default its set to 60 min. So QConnect will have 1 hour of calls to calculate AHT.
 ![reIN](https://github.com/virtualq/QConnect-Release/blob/master/Docs/feature_imgs/RemoveCallerInterval.png)  
+  
+  
+
 **Note:** we calculate AHT,    
 1. record every caller's connection time and disconnection time on an agent. So HandlingTimeForASingleCaller = DisconnectionTime - ConnectionTime  
 2. combine and take average of all these individual HTs. so, AHTofLinegorup =  Sum of individual HTs of last one hour / count of individual HTs of last one hour  
